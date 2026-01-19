@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="Hotel.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="../MyApp.Domen/Hotel.Domen.csproj" />
+  </Folder>
+  <Folder Name="/Core/Application/">
+    <Project Path="../MyApp.Application/Hotel.Application.csproj" />
+  </Folder>
+  <Folder Name="/Infosturactior/">
+    <Project Path="../MyApp.Infstructior/Hotel.Infstructior.csproj" />
+  </Folder>
+  <Folder Name="/WindowsForms/">
+    <Project Path="../HotelsSystems/HotelsSystems.csproj" Id="abae766e-2be2-4ccf-9c01-fa8dee1c1398" />
+    <Project Path="../Service Layer/Service Layer.csproj" Id="8a9478ec-fa64-4fba-81c3-f354078485fe" />
+  </Folder>
+</Solution>

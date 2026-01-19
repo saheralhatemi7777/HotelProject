@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Hotel.WebApi.csproj",
+        "Action": "Start",
+        "DebugTarget": "IIS Express"
+      },
+      {
+        "Path": "..\\HotelsSystems\\HotelsSystems.csproj",
+        "Action": "Start",
+        "DebugTarget": "HotelsSystems"
+      }
+    ]
+  }
+]

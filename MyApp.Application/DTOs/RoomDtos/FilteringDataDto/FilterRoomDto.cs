@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Hotel.Application.DTOs.RoomDtos.FilteringDataDto
+{
+    public record FilterRoomDto
+    {
+        public int? RoomNumber { get; set; }
+        public string? RoomType { get; set; }
+        public string? Floor { get; set; }
+        public string? Features { get; set; }
+        public string? ImageRoom { get; set; }
+        public string? RoomCapacity { get; set; }
+        public int? PriceRoom { get; set; }
+        public string? Status { get; set; }
+        public string? Descreption { get; set; }
+        public string? UserName { get; set; }
+    }
+
+}

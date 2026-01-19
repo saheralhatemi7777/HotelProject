@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebuggerFlavor>ProjectDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ActiveDebugProfile>HotelsSystems</ActiveDebugProfile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Auth\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Auth\frmUpdateMyPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Booking\frmAddNewBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Booking\frmShowAllBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Booking\frmShowAllBookingCanceled.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Booking\frmShowBookingDetils.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Guests\frmAddUpdateGuests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Guests\frmShowAllGuests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Items\frmAddUpdateitems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Items\frmMinDepartment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Items\frmShowAllitems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Rooms\frmAddUpdateRooms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Rooms\frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Rooms\frmRoomDetils.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Rooms\frmShowAllRooms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockMovement\frmAddUpdateStockMovement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockMovement\frmshowAllStockMovement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Users\FrmAddNewUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Users\frmShowUserDetils.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Users\frmUpdateUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
